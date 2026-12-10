@@ -2,7 +2,7 @@
   "schemaVersion": "1.0",
   "skillId": "tx-pr-auditor",
   "displayName": "TX PR Auditor",
-  "version": "1.2.3",
+  "version": "1.2.4",
   "runtime": {
     "type": "python",
     "entrypoint": "src/main.py",
@@ -161,7 +161,8 @@
         "4.1.0",
         "4.1.1",
         "4.1.2",
-        "4.1.3"
+        "4.1.3",
+        "4.1.4"
       ]
     }
   ],
